@@ -25,6 +25,7 @@ defined('MOODLE_INTERNAL') || die();
 global $CFG;
 require_once($CFG->dirroot . '/mod/quiz/accessrule/dailyattempts/rule.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\quizaccess_dailyattempts::class)]
 /**
  * Tests for the attempts per day rule.
  *
